@@ -2,7 +2,7 @@
 
 Motif-based, latency-aware concealment of a "mastermind" node in a network, evaluated against SIR epidemic spreading and a Node2Vec + GCN attacker.
 
-B.Tech CSE project (CS 793 Major Project-I), JIS College of Engineering, Kalyani. Team T4-2026-031.
+B.Tech CSE project (Major Project-I), JIS College of Engineering, Kalyani. Team T4-2026-031.
 
 **Team:** Ashish Pathak, Ashvini Bhagat, Arpan Das, Arijit Mondal
 **Guide:** Prof. Amrita Namritha
