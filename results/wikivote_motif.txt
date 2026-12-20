@@ -1,0 +1,13 @@
+Graph: 7115 nodes, 100762 edges | hidden community: 2186 | mastermind: 2565 | ASPL0 ~ 3.162 | tau = 1.05
+TIMING (ek baar, poore graph par): motif counts (tri+wedge+4cycle, scipy) = 0.56s | networkx triangles = 0.31s | sampled betweenness (k=300) = 12.28s
+
+==========================================================================================================================================================
+Strategy      Tri%  Wedge%    C4% MotifDrop%  Motif rank     Clus b->a  ASPL+% edits    SIR size% (mean±std)  GCN rank bef/st/ad  evade st/ad    sec
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+HMOTIF-LAT    27.1     4.3   18.2       16.5        1->1   0.055->0.042    0.00    45          -0.08 ± 0.77                5/7/8    0.00/0.00  428.5
+HMOTIF        27.1     4.3   18.2       16.5        1->1   0.055->0.042    0.00    45          -0.08 ± 0.77                5/7/8    0.00/0.00  357.8
+HMIC           6.2     5.5    5.3        5.7        1->1   0.055->0.054   -0.02    45          -0.06 ± 0.77               5/7/12    0.00/0.00  352.0
+RANDOM         6.0     5.5    6.2        5.9        1->1   0.055->0.054    0.02    45          -0.15 ± 0.81                5/8/7    0.00/0.00  353.8
+==========================================================================================================================================================
+Motif rank: bada number = chhupa hua (1 = sabse suspicious). GCN rank: 1 = attacker ne sabse pehle pakda. evade = mastermind attacker ki flagged list se bahar raha.
+Saved results\wikivote_motif.json and results\wikivote_motif.txt

@@ -1,0 +1,14 @@
+Graph: 4039 nodes, 88234 edges | hidden community: 548 | mastermind: 3437 | ASPL0 ~ 3.554 | tau = 1.05
+TIMING (ek baar, poore graph par): motif counts (tri+wedge+4cycle, scipy) = 1.72s | networkx triangles = 2.47s | sampled betweenness (k=300) = 45.48s
+
+==========================================================================================================================================================
+Strategy      Tri%  Wedge%    C4% MotifDrop%  Motif rank     Clus b->a  ASPL+% edits    SIR size% (mean±std)  GCN rank bef/st/ad  evade st/ad    sec
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+HMOTIF-LAT    31.7    10.0   36.8       26.1    286->386   0.032->0.025    0.08    41           0.17 ± 0.83       4039/4039/4039    1.00/1.00  462.0
+HMOTIF        31.7    10.0   36.8       26.1    286->386   0.032->0.025    0.08    41           0.17 ± 0.83       4039/4039/4039    1.00/1.00  413.7
+HMIC           2.2     2.9    1.6        2.2    286->289   0.032->0.032    0.79    23           0.06 ± 0.78       4039/4039/4039    1.00/1.00  424.8
+RANDOM         9.1    10.7    8.9        9.6    286->309   0.032->0.033    0.15    45           0.16 ± 0.80       4039/4039/4039    1.00/1.00  426.0
+==========================================================================================================================================================
+Motif rank: bada number = chhupa hua (1 = sabse suspicious). GCN rank: 1 = attacker ne sabse pehle pakda. evade = mastermind attacker ki flagged list se bahar raha.
+WARNING: attacker edits se PEHLE bhi mastermind ko (poori tarah) nahi pakad paaya -> evade numbers bharosemand nahi. --gnn-q badhao (jaise 0.05) ya --epochs/--walks badhao.
+Saved results\facebook_combined_motif.json and results\facebook_combined_motif.txt
